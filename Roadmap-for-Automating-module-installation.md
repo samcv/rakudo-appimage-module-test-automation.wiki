@@ -10,3 +10,4 @@ Proof of concept:
 * https://github.com/samcv/rakudo-appimage-module-test-automation/blob/master/failingmods.p6
 * Gets failing modules from hack.perl6.org's json and processes it into a list. Eventually need to find a way to have it update the markdown file with issues we have opened relating to the module's failing
  * What the output currently looks like for that script: https://gist.github.com/samcv/5339208c44a4d65f5165508e02dd0cee
+
